@@ -1,26 +1,25 @@
 # Hi, I'm Cady Hoffmann
 
 MS Computer Science candidate @ Northeastern University  
-Interested in Machine Learning, NLP, and Recommendation Systems
+Interested in Machine Learning, Recommendation Systems, Computer Vision, and Generative AI
 
 ---
 
 ## Featured Projects
 
-### Spotify Artist Recommendation System
-Graph-based recommender using PageRank, HITS, and node2vec link prediction  
-Improved AUC by 18% over heuristic baselines  
-→ [View Project](https://github.com/cadyehoffmann/spotify-recsys)
+### Robustness vs. Accuracy Tradeoff In SVMs vs. CNNs
+Add info about project
+Add performance metrics
+→ [View Project]()
 
-### NLP Meeting Assistant
-Extracts tasks, decisions, and deadlines from transcripts using transformers  
-F1 = 0.86 on labeled dataset  
-→ [View Project](https://github.com/cadyehoffmann/meeting-nlp)
+### Learn My Palate Wine Recommender
+In progress
+→ [View Project]()
 
 ---
 
 ## Skills
-Python • PyTorch • scikit-learn • NetworkX • NLP • Graph ML • SQL
+Python • PyTorch • scikit-learn • NumPy • Pandas • Matplotlib • NetworkX • NLP • SQL • NLTK • Pathpy • RegEx • NetworkX 
 
 ---
 
