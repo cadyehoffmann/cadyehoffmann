@@ -32,7 +32,7 @@ Investigating how convolutional neural network architectures influence the visua
 - Designing controlled experiments to investigate **texture vs. shape bias, spatial masking, image-category effects, and RGB channel sensitivity**.
 - Exploring how architecture and feature depth affect activation patterns, input gradients, and the preservation of visual structure.
 
-→ [View Project](DEEPDREAM-REPO-URL)
+→ [View Project](https://github.com/cadyehoffmann/deepdream-cnn-comparison)
 
 ### 3. [Deep Learning Demos](https://github.com/cadyehoffmann/deep-learning-demos)
 
