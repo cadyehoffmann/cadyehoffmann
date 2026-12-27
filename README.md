@@ -1,6 +1,6 @@
 # Hi, I'm Cady Hoffmann
 
-MS Computer Science candidate at **Northeastern University**, expected May 2027, specializing in Machine Learning, Deep Learning, and Computer Vision.
+Incoming Machine Learning Engineer Co-op at MORSE Corp and MS Computer Science candidate at **Northeastern University**, expected December 2027, specializing in Deep Learning, Machine Learning, and Computer Vision.
 
 Interested in developing and understanding intelligent systems through applied research, experimental evaluation, and interpretable visualizations.
 
