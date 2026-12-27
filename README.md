@@ -10,9 +10,9 @@ Interested in developing and understanding intelligent systems through applied r
 
 ### 1. [World Models: Learning and Acting in Latent Space](https://cadyehoffmann.github.io/world-models/)
 
-**Technologies: Python · PyTorch · JavaScript · Gymnasium**
+**<ins>Technologies:</ins>** Python · PyTorch · JavaScript · Gymnasium
 
-**Concepts: World Models · Generative Modeling · Representation Learning · Reinforcement Learning · Evolutionary Optimization (CMA-ES)**
+**<ins>Concepts:</ins>** World Models · Generative Modeling · Representation Learning · Reinforcement Learning · Evolutionary Optimization (CMA-ES)
 
 A reproduction and extension of the World Models architecture, investigating how agents can learn compressed representations of their environments, predict future states, and develop control policies entirely within learned simulations.
 
@@ -26,7 +26,9 @@ A reproduction and extension of the World Models architecture, investigating how
 
 ### 2. [Dreaming Differently: An Experimental Comparison of Feature Amplification Across CNN Architectures](https://github.com/cadyehoffmann/deepdream-cnn-comparison)
 
-**Python · PyTorch · Computer Vision · Feature Visualization · Experimental Analysis**
+**<ins>Technologies:</ins>** Python · PyTorch · NumPy · Matplotlib
+
+**<ins>Concepts:</ins>** Computer Vision · Feature Visualization · Representation Learning · Neural Network Interpretability · Gradient Ascent
 
 An experimental investigation of how convolutional neural network architectures influence the visual features amplified by DeepDream, a gradient-ascent-based feature visualization technique.
 
@@ -40,7 +42,9 @@ An experimental investigation of how convolutional neural network architectures 
 
 ### 3. [Comparative Robustness of SVMs and CNNs Under Gaussian Noise](https://github.com/cadyehoffmann/svm-cnn-noise-robustness)
 
-**Python · PyTorch · scikit-learn · NumPy · Statistical Analysis**
+**<ins>Technologies:</ins>** Python · PyTorch · scikit-learn · NumPy · Matplotlib
+
+**<ins>Concepts:</ins>** Image Classification · Model Robustness · Statistical Analysis · Experimental Design · Bootstrap Resampling
 
 An experimental comparison of four image classifiers—CNN, RBF SVM, linear One-vs-One SVM, and linear One-vs-Rest SVM—evaluating how classification performance degrades under Gaussian noise on CIFAR-10.
 
@@ -52,7 +56,9 @@ An experimental comparison of four image classifiers—CNN, RBF SVM, linear One-
 
 ### 4. [Deep Learning Demos](https://github.com/cadyehoffmann/deep-learning-demos)
 
-**Python · JavaScript · Neural Networks · Generative Modeling · Interactive Visualization**
+**<ins>Technologies:</ins>** Python · PyTorch · JavaScript · HTML · CSS
+
+**<ins>Concepts:</ins>** Neural Network Architectures · Automatic Differentiation · Gradient-Based Optimization · Generative Modeling · Interactive Visualization
 
 A collection of interactive technical demonstrations designed to explain the mathematics, algorithms, and computational behavior underlying deep learning.
 
