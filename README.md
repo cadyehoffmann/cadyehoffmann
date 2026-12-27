@@ -10,7 +10,9 @@ Interested in developing and understanding intelligent systems through applied r
 
 ### 1. [World Models: Learning and Acting in Latent Space](https://cadyehoffmann.github.io/world-models/)
 
-**PyTorch · TensorFlow · scikit-learn · Neural Networks · Computer Vision · NLP · Generative Modeling · Representation Learning · World Models · Reinforcement Learning · Evolutionary Optimization (CMA-ES)**
+**Technologies: Python · PyTorch · JavaScript · Gymnasium**
+
+**Concepts: World Models · Generative Modeling · Representation Learning · Reinforcement Learning · Evolutionary Optimization (CMA-ES)**
 
 A reproduction and extension of the World Models architecture, investigating how agents can learn compressed representations of their environments, predict future states, and develop control policies entirely within learned simulations.
 
